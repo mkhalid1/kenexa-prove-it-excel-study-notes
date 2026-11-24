@@ -9,7 +9,7 @@ Two plans: one for a week, one for when the test link has already arrived. Both 
 | Day | Focus | What to do |
 |---|---|---|
 | 1 | Baseline | Read the [test overview](test-overview.md) and find out from your invitation or recruiter whether you have Normal User, Power User or the Whole Test. Take the [diagnostic](diagnostic.md). Note your two weakest parts. |
-| 2 | Formatting and editing | Read the [formatting guide](sections/formatting-and-editing.md). Do all 10 items on paper, then redo each one in real Excel. |
+| 2 | Formatting and editing | Read the [formatting guide](sections/formatting-and-editing.md). Do both items on paper, then redo each one in real Excel. |
 | 3 | Workbook commands and page layout | Read the [workbook commands](sections/workbook-and-sheet-commands.md) and [page layout](sections/page-layout-and-printing.md) guides. Do both item sets in Excel. Open the Page Setup dialog and read all four tabs. |
 | 4 | Formulas | Read the [formulas guide](sections/formulas-and-functions.md). Rebuild its sheet and type every formula. Power User: also do [lookups and logic](sections/lookups-and-logic.md). |
 | 5 | First timed run | Take a full timed practice test, such as the [free one on PrepClubs](https://prepclubs.com/free-practice-tests/kenexa-prove-it?utm_source=github&utm_medium=referral&utm_campaign=study-notes&utm_content=kenexa-prove-it-excel). Score it by category. Read the [timing guide](timing.md). |

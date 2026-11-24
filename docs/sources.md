@@ -44,7 +44,7 @@ The questions in the [FAQ](faq.md) marked "asked on Google" come from the Google
 
 ## What is our own guidance
 
-Anything not in the tables above is our own teaching: the methods, the traps, the timing advice, the study plans and all 92 practice items. Ribbon paths are written for Excel for Microsoft 365 and Excel 2016 or later on Windows, as `Tab > Group > Command`. Older versions put some commands in different places.
+Anything not in the tables above is our own teaching: the methods, the traps, the timing advice, the study plans and all 28 practice items. Ribbon paths are written for Excel for Microsoft 365 and Excel 2016 or later on Windows, as `Tab > Group > Command`. Older versions put some commands in different places.
 
 Every formula result in the practice items was checked by building the sheet and calculating it in a spreadsheet engine (the Python [formulas](https://pypi.org/project/formulas/) library, which evaluates Excel formulas) instead of working it out by hand. The script is in [tools/check_formulas.py](../tools/check_formulas.py).
 

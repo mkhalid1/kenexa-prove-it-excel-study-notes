@@ -53,79 +53,16 @@ Lookup and nested IF tasks take the longest on the test: allow up to two to thre
 
 ## Practice items
 
-These 10 items are original, written for these notes. They are not taken from any SHL, IBM or Kenexa test. Every result was checked by calculating the sheet in a spreadsheet engine (see [Sources](../sources.md#what-is-our-own-guidance)).
+These 2 items are original, written for these notes. They are not taken from any SHL, IBM or Kenexa test. Every result was checked by calculating the sheet in a spreadsheet engine (see [Sources](../sources.md#what-is-our-own-guidance)).
 
-**Item 1.** What does `=VLOOKUP("P30",D2:F6,3,FALSE)` return?
-
-- A. Folders
-- B. #N/A
-- C. P30
-- D. 0
-
-**Item 2.** What does `=VLOOKUP("P35",D2:F6,2,FALSE)` return?
+**Item 1.** What does `=VLOOKUP("P35",D2:F6,2,FALSE)` return?
 
 - A. Stapler
 - B. 0
 - C. Folders
 - D. #N/A
 
-**Item 3.** What does `=IFERROR(VLOOKUP("P35",D2:F6,2,FALSE),"Not found")` return?
-
-- A. Folders
-- B. FALSE
-- C. Not found
-- D. #N/A
-
-**Item 4.** What does `=INDEX(E2:E6,MATCH(22,F2:F6,0))` return?
-
-- A. Tape
-- B. P50
-- C. 22
-- D. 5
-
-**Item 5.** In Excel for Microsoft 365, what does `=XLOOKUP("Paper",E2:E6,D2:D6)` return?
-
-- A. #N/A, because XLOOKUP cannot look to the left
-- B. P20
-- C. 15
-- D. 2
-
-**Item 6.** What does `=SUMIF(F2:F6,">10")` return?
-
-- A. 3
-- B. 85
-- C. 77
-- D. 62
-
-**Item 7.** What does `=COUNTIFS(F2:F6,">0",F2:F6,"<20")` return?
-
-- A. 4
-- B. 2
-- C. 3
-- D. 1
-
-**Item 8.** What does `=IF(AND(F4=0,D4="P30"),"Reorder","OK")` return?
-
-- A. Reorder
-- B. OK
-- C. TRUE
-- D. #VALUE!
-
-**Item 9.** What does `=IF(OR(F5>10,F6>10),"Yes","No")` return?
-
-- A. Yes
-- B. FALSE
-- C. 22
-- D. No
-
-**Item 10.** What does `=VLOOKUP("P35",D2:F6,2,TRUE)` return? (The codes in column D are sorted A to Z.)
-
-- A. #N/A
-- B. Folders
-- C. Stapler
-- D. Paper
-
-**Item 11.** What does `=IF(G2>=90,"A",IF(G2>=75,"B","C"))` return?
+**Item 2.** What does `=IF(G2>=90,"A",IF(G2>=75,"B","C"))` return?
 
 - A. A
 - B. #NAME?
@@ -133,41 +70,25 @@ These 10 items are original, written for these notes. They are not taken from an
 - D. C
 
 <details>
-<summary>Answers and explanations, items 1 to 11</summary>
+<summary>Answers and explanations, items 1 and 2</summary>
 
-**Item 1: D.** VLOOKUP finds P30 in the first column (row 4 of the sheet) and returns the third column of the table, Stock, which is 0. *Why not A:* Folders is column 2. *Why not B:* P30 exists, so there is a match.
+**Item 1: D.** There is no P35 and the match type is FALSE (exact), so VLOOKUP returns #N/A. *Why not C:* only an approximate match would settle for the nearest smaller code.
 
-**Item 2: D.** There is no P35 and the match type is FALSE (exact), so VLOOKUP returns #N/A. *Why not C:* only an approximate match would settle for the nearest smaller code.
-
-**Item 3: C.** The inner VLOOKUP returns #N/A, as in item 2, and IFERROR replaces any error with the text you give it. *Why not D:* IFERROR catches #N/A.
-
-**Item 4: A.** MATCH looks for 22 in F2:F6 with an exact match and finds it in position 5. INDEX then returns the fifth value of E2:E6, which is Tape. *Why not D:* 5 is what MATCH returns on its own; INDEX turns the position into the value.
-
-**Item 5: B.** XLOOKUP looks for "Paper" in E2:E6 and returns the matching value from D2:D6, which is P20. XLOOKUP can return a column to the left of the search column, which VLOOKUP cannot. *Why not A:* that limit belongs to VLOOKUP. *Why not D:* 2 is the position, which XLOOKUP does not return.
-
-**Item 6: C.** With only one range given, SUMIF tests and adds the same cells. The values above 10 are 40, 15 and 22, which total 77. *Why not B:* 85 is the sum of every value, including 0 and 8. *Why not A:* 3 is how many values are above 10, which is what COUNTIF would return.
-
-**Item 7: B.** Both conditions must be true: more than 0 and less than 20. Only 15 and 8 qualify, so the count is 2. *Why not C:* 0 fails "more than 0" and is not counted.
-
-**Item 8: A.** F4 is 0 and D4 is P30, so both tests are true, AND returns TRUE, and IF returns "Reorder". *Why not B:* "OK" needs at least one test to be false.
-
-**Item 9: A.** F5 is 8, which is not above 10, but F6 is 22, which is. OR needs only one true test, so IF returns "Yes". *Why not D:* that would be the result with AND.
-
-**Item 10: B.** With TRUE (approximate match) on a sorted list, VLOOKUP returns the row with the largest code that is not greater than P35. That is P30, so it returns Folders from column 2. No error appears, which is why approximate match is dangerous on codes. *Why not A:* only an exact match gives #N/A here.
-
-**Item 11: C.** G2 is 75. The first test, 75 >= 90, is false, so Excel moves to the inner IF. 75 >= 75 is true, so the result is "B". *Why not D:* "C" is only returned when both tests fail.
+**Item 2: C.** G2 is 75. The first test, 75 >= 90, is false, so Excel moves to the inner IF. 75 >= 75 is true, so the result is "B". *Why not D:* "C" is only returned when both tests fail.
 
 </details>
 
+Want more? The [free timed Kenexa Prove It style Excel practice test on PrepClubs](https://prepclubs.com/free-practice-tests/kenexa-prove-it?utm_source=github&utm_medium=referral&utm_campaign=study-notes&utm_content=kenexa-prove-it-excel) has a full 30-question run with real spreadsheet grids, every answer explained.
+
 ## Score yourself
 
-| Item | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| Answer | D | D | C | A | B | C | B | A | A | B | C |
+| Item | 1 | 2 |
+|---|---|---|
+| Answer | D | C |
 
-- **10 to 11:** you are ready for the formula side of the Power User test.
-- **7 to 9:** check whether your misses cluster on match type (items 2, 10) or on conditional maths (items 6, 7). Practise that cluster in a real sheet.
-- **6 or fewer:** go back to the method and write the four parts of each lookup in words before you type it. Then rebuild the table above in Excel and try each formula yourself.
+- **2 of 2:** you are ready for the formula side of the Power User test.
+- **1 of 2:** check whether your misses cluster on match type (item 1) or on nested IF logic (item 2). Practise that cluster in a real sheet.
+- **0 of 2:** go back to the method and write the four parts of each lookup in words before you type it. Then rebuild the table above in Excel and try each formula yourself.
 
 ## Next step
 

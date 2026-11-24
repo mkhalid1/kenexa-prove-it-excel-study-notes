@@ -66,7 +66,7 @@ No. Microsoft's certification exams are separate qualifications run by Microsoft
 
 ## Where can I practise for free?
 
-- The 92 practice items in this repo, starting with the [diagnostic](diagnostic.md)
+- The 28 practice items in this repo, starting with the [diagnostic](diagnostic.md)
 - Your own copy of Excel, rebuilding the sheets in the section guides
 - The [free timed Kenexa Prove It style Excel practice test on PrepClubs](https://prepclubs.com/free-practice-tests/kenexa-prove-it?utm_source=github&utm_medium=referral&utm_campaign=study-notes&utm_content=kenexa-prove-it-excel)
 

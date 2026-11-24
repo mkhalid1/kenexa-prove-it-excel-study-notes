@@ -1,13 +1,13 @@
 # Kenexa Prove It Excel Study Notes
 
-A free, complete study guide for the Kenexa Prove It Excel test, the Excel skills test from IBM Kenexa that SHL now delivers: what the Normal User, Power User and Whole Test versions cover, a clear method for each of seven skill areas, 92 original practice items with full explanations, how the score report really works, and study plans for a week or a weekend. Written for anyone sent the test, with a dedicated page for office and admin applicants. Facts about the test come only from SHL, IBM and an employer's own guide, each one [cited](docs/sources.md). Every formula answer was checked in a spreadsheet engine.
+A free, complete study guide for the Kenexa Prove It Excel test, the Excel skills test from IBM Kenexa that SHL now delivers: what the Normal User, Power User and Whole Test versions cover, a clear method for each of seven skill areas, 28 original practice items with full explanations, how the score report really works, and study plans for a week or a weekend. Written for anyone sent the test, with a dedicated page for office and admin applicants. Facts about the test come only from SHL, IBM and an employer's own guide, each one [cited](docs/sources.md). Every formula answer was checked in a spreadsheet engine.
 
 Want to see where you stand first? Take the [free timed Kenexa Prove It style Excel practice test on PrepClubs](https://prepclubs.com/free-practice-tests/kenexa-prove-it?utm_source=github&utm_medium=referral&utm_campaign=study-notes&utm_content=kenexa-prove-it-excel), or the shorter [15-minute diagnostic](docs/diagnostic.md) in this repo.
 
 ## Start here
 
 1. **Find out your level.** Your invitation or recruiter can tell you: Normal User, Power User or Whole Test. The [test overview](docs/test-overview.md#normal-user-power-user-and-whole-test) shows what each covers.
-2. **Find your weak areas.** Take the [15-minute diagnostic](docs/diagnostic.md). It has three items from each area and tells you where to start.
+2. **Find your weak areas.** Take the [15-minute diagnostic](docs/diagnostic.md). It has two items from each area and tells you where to start.
 3. **Fix the weakest area first.** Open its guide below, learn the method and the traps, then do its practice items in real Excel.
 4. **Follow a plan.** Use the [7-day plan](docs/study-plans.md#7-day-plan), or the [2-day plan](docs/study-plans.md#2-day-plan) if your test link has already arrived.
 
@@ -40,7 +40,7 @@ Sources: [SHL's IBM Kenexa catalog](https://www.shl.com/c/global/ibm-kenexa-cata
 | Charts and insert tools | Chart types and chart tools, links, pictures, notes, sparklines, symbols | Both | [Charts](docs/sections/charts-and-insert-tools.md) |
 | Page layout and printing | Orientation, print area, print titles, scaling, headers and footers, page breaks | Normal User | [Page layout](docs/sections/page-layout-and-printing.md) |
 
-Every guide has the same parts: what it measures, how the tasks look, a step-by-step method, the traps that cost points, timing advice, 10 or 11 original practice items with explanations, and a score table.
+Every guide has the same parts: what it measures, how the tasks look, a step-by-step method, the traps that cost points, timing advice, 2 original practice items with explanations, and a score table.
 
 ## Contents
 
@@ -198,7 +198,7 @@ Every guide has the same parts: what it measures, how the tasks look, a step-by-
 
 ## About the practice items
 
-All 92 practice items are original, written for these notes. None are taken from any Kenexa, IBM or SHL test, from Microsoft's materials or from any prep site. They follow what SHL says each level covers, so the skills transfer to the real test. Ribbon paths are written for Excel for Microsoft 365 and Excel 2016 or later on Windows.
+All 28 practice items are original, written for these notes. None are taken from any Kenexa, IBM or SHL test, from Microsoft's materials or from any prep site. They follow what SHL says each level covers, so the skills transfer to the real test. Ribbon paths are written for Excel for Microsoft 365 and Excel 2016 or later on Windows.
 
 Every formula result was calculated in a spreadsheet engine, not worked out by hand. To rerun the check yourself:
 

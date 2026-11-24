@@ -17,7 +17,7 @@ These are the tools that turn a raw list into something a manager can read. SHL'
 
 A list of records with headers in row 1, and an instruction such as "Sort the list by Region A to Z, then by Sales largest to smallest" or "Create a PivotTable on a new sheet that shows total Sales for each Region." Dialog boxes matter here: the test often expects you to set options inside the Sort, Data Validation or Conditional Formatting dialogs.
 
-Items 7 to 9 use this list in J1:K7.
+Item 2 uses this list in J1:K7.
 
 | | J | K |
 |---|---|---|
@@ -53,7 +53,7 @@ Single-dialog tasks (sort, filter, validation) take about a minute. A PivotTable
 
 ## Practice items
 
-These 10 items are original, written for these notes. They are not taken from any SHL, IBM or Kenexa test. The PivotTable totals were checked by calculating them in a spreadsheet engine (see [Sources](../sources.md#what-is-our-own-guidance)).
+These 2 items are original, written for these notes. They are not taken from any SHL, IBM or Kenexa test. The PivotTable totals were checked by calculating them in a spreadsheet engine (see [Sources](../sources.md#what-is-our-own-guidance)).
 
 **Item 1.** The task: "Sort the list by Region A to Z, and within each region by Sales from largest to smallest." What is the most direct route?
 
@@ -62,103 +62,33 @@ These 10 items are original, written for these notes. They are not taken from an
 - C. Home > Editing > Sort & Filter > Custom Sort, and choose Sort left to right
 - D. Data > Sort & Filter > Sort; Sort by Region, A to Z; Add Level; Then by Sales, Largest to Smallest
 
-**Item 2.** The task: "Show only the rows where Region is North." Which route?
-
-- A. Data > Sort & Filter > Filter, then in the Region drop-down tick only North
-- B. Home > Editing > Find & Select > Find "North"
-- C. Data > Data Tools > Remove Duplicates on Region
-- D. Data > Sort & Filter > Sort by Region
-
-**Item 3.** A customer list has some rows entered twice, with every column identical. The task: "Delete the repeated rows, keeping one of each." Which command?
-
-- A. Data > Data Tools > Remove Duplicates, with all columns ticked
-- B. Home > Styles > Conditional Formatting > Highlight Cells Rules > Duplicate Values
-- C. Data > Data Tools > Consolidate
-- D. Data > Sort & Filter > Advanced, with no options
-
-**Item 4.** Column A holds names like "Khan, Sara". The task: "Split the surnames into column A and the first names into column B." Which tool?
-
-- A. Home > Alignment > Wrap Text
-- B. Data > Data Tools > Text to Columns, Delimited, with Comma as the delimiter
-- C. Formulas > Text > CONCAT
-- D. Data > Data Tools > Text to Columns, Fixed width
-
-**Item 5.** The task: "Allow only whole numbers from 1 to 10 in C2:C50." After selecting C2:C50, which setting?
-
-- A. Data > Data Tools > Data Validation; Allow: List; Source 1,10
-- B. Review > Protect > Allow Edit Ranges
-- C. Home > Number > Number Format > Number, with 0 decimal places
-- D. Data > Data Tools > Data Validation; Allow: Whole number; Data: between; Minimum 1; Maximum 10
-
-**Item 6.** The task: "Give every value above 100 in K2:K7 a light red fill." After selecting K2:K7, which route?
-
-- A. Home > Font > Fill Color > Red
-- B. Home > Styles > Conditional Formatting > Highlight Cells Rules > Greater Than, enter 100, choose a light red fill
-- C. Data > Sort & Filter > Filter > Number Filters > Greater Than
-- D. Home > Styles > Format as Table
-
-**Item 7.** The task: "Create a PivotTable that shows total Sales for each Region." In the PivotTable Fields pane, where do the two fields go?
+**Item 2.** The task: "Create a PivotTable that shows total Sales for each Region." In the PivotTable Fields pane, where do the two fields go?
 
 - A. Region in Values, Sales in Rows
 - B. Region in Rows, Sales in Values
 - C. Both in Rows
 - D. Region in Filters, Sales in Columns
 
-**Item 8.** You build the PivotTable from item 7 on the list in J1:K7, with Sum of Sales. What total does it show for North?
-
-- A. 180
-- B. 120
-- C. 3
-- D. 350
-
-**Item 9.** You change K3 from 80 to 90 after building the PivotTable. The PivotTable still shows South as 110. What do you do?
-
-- A. Press Ctrl+Z
-- B. Formulas > Calculation > Calculate Now
-- C. Click inside the PivotTable, then PivotTable Analyze > Data > Refresh
-- D. Rebuild the PivotTable from scratch
-
-**Item 10.** B5 holds a formula that calculates monthly profit from a sales figure in B2. The task: "Find the sales figure in B2 that makes the profit in B5 exactly 5000." Which tool?
-
-- A. Data > Forecast > What-If Analysis > Goal Seek; Set cell B2; To value 5000; By changing cell B5
-- B. Data > Forecast > Forecast Sheet
-- C. Data > Forecast > What-If Analysis > Goal Seek; Set cell B5; To value 5000; By changing cell B2
-- D. Data > Data Tools > Data Validation on B5
-
 <details>
-<summary>Answers and explanations, items 1 to 10</summary>
+<summary>Answers and explanations, items 1 and 2</summary>
 
 **Item 1: D.** The Sort dialog with two levels sorts by Region first and by Sales inside each region, in one action. *Why not B:* sorting twice with the quick buttons leaves the list sorted by Sales, with the regions mixed together again, because the second sort reorders every row. (Doing the quick sorts in reverse order, Sales first and Region last, would work, but the dialog is the reliable way.) *Why not C:* left to right sorts columns, not rows.
 
-**Item 2: A.** Filter adds drop-down arrows to the headers, and ticking only North hides the other rows. *Why not D:* sorting groups the North rows together but still shows everything. *Why not C:* Remove Duplicates would delete rows, not hide them.
-
-**Item 3: A.** Remove Duplicates with every column ticked deletes rows that match another row in every column, keeping the first. *Why not B:* that highlights duplicates but deletes nothing. *Why not C:* Consolidate summarises data from several ranges.
-
-**Item 4: B.** The comma separates the two parts, so Delimited with Comma splits "Khan, Sara" into "Khan" and " Sara". (Tick Space as well, or trim afterwards, to remove the leading space.) *Why not D:* names have different lengths, so a fixed split point would cut them in the wrong place. *Why not C:* CONCAT joins text; it does not split it.
-
-**Item 5: D.** Data Validation with Allow: Whole number between 1 and 10 rejects decimals, text and numbers outside the range. *Why not C:* a number format only changes the display; you could still type 3.7 or 50. *Why not A:* a list of "1,10" would allow only the two values 1 and 10.
-
-**Item 6: B.** Highlight Cells Rules > Greater Than applies the fill only to cells above the value, and it updates if the numbers change. *Why not A:* a manual fill colours every selected cell, whatever its value. *Why not C:* filtering hides rows; it does not colour them.
-
-**Item 7: B.** "Total Sales for each Region" means one row per region (Rows) with Sales added up (Values). *Why not A:* putting the text field in Values would count the regions, not total the sales.
-
-**Item 8: A.** The North rows are 120, 45 and 15, which add up to 180. *Why not C:* 3 is the number of North rows, which a Count would show. *Why not D:* 350 is the grand total for all regions.
-
-**Item 9: C.** A PivotTable stores a snapshot of its source, so you Refresh it after the source changes. South would then show 120. *Why not B:* Calculate Now recalculates formulas; PivotTables are not formulas.
-
-**Item 10: C.** Goal Seek changes one input cell until a formula cell reaches the value you want. The formula (B5) is the Set cell and the input (B2) is the changing cell. *Why not A:* the Set cell must contain a formula, and B2 is the input.
+**Item 2: B.** "Total Sales for each Region" means one row per region (Rows) with Sales added up (Values). *Why not A:* putting the text field in Values would count the regions, not total the sales.
 
 </details>
 
+Want more? The [free timed Kenexa Prove It style Excel practice test on PrepClubs](https://prepclubs.com/free-practice-tests/kenexa-prove-it?utm_source=github&utm_medium=referral&utm_campaign=study-notes&utm_content=kenexa-prove-it-excel) has a full 30-question run with real spreadsheet grids, every answer explained.
+
 ## Score yourself
 
-| Item | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Answer | D | A | A | B | D | B | B | A | C | C |
+| Item | 1 | 2 |
+|---|---|---|
+| Answer | D | B |
 
-- **9 to 10:** you handle lists like an analyst. Make sure you can also do each one quickly in a real sheet.
-- **6 to 8:** the usual misses are multi-level sorting and where Conditional Formatting lives. Reread the traps list.
-- **5 or fewer:** build the list above in Excel and do every item for real, including a PivotTable. Fifteen minutes of hands-on work fixes most of this section.
+- **2 of 2:** you handle lists like an analyst. Make sure you can also do each one quickly in a real sheet.
+- **1 of 2:** the usual misses are multi-level sorting and where Conditional Formatting lives. Reread the traps list.
+- **0 of 2:** build the list above in Excel and do every item for real, including a PivotTable. Fifteen minutes of hands-on work fixes most of this section.
 
 ## Next step
 
