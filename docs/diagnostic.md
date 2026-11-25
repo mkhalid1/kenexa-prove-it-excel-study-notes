@@ -1,4 +1,6 @@
-<!-- nav:top -->[Contents](../README.md#contents) · Previous: [The Kenexa Prove It Excel test explained](test-overview.md) · Next: [Formatting and editing](sections/formatting-and-editing.md)<!-- /nav:top -->
+<!-- nav:top -->
+[Contents](../README.md#contents) · Previous: [The Kenexa Prove It Excel test explained](test-overview.md) · Next: [Formatting and editing](sections/formatting-and-editing.md)
+<!-- /nav:top -->
 
 # 15-minute diagnostic
 
@@ -218,4 +220,6 @@ Then pick a [study plan](study-plans.md). If you want a full timed run with real
 
 ---
 
-<!-- nav:bottom -->← Previous: [The Kenexa Prove It Excel test explained](test-overview.md) | Next: [Formatting and editing](sections/formatting-and-editing.md) → | [Back to contents](../README.md#contents)<!-- /nav:bottom -->
+<!-- nav:bottom -->
+← Previous: [The Kenexa Prove It Excel test explained](test-overview.md) | Next: [Formatting and editing](sections/formatting-and-editing.md) → | [Back to contents](../README.md#contents)
+<!-- /nav:bottom -->

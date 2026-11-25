@@ -1,4 +1,6 @@
-<!-- nav:top -->[Contents](../README.md#contents) · Previous: [Timing and pacing](timing.md) · Next: [For office and admin applicants](office-and-admin-applicants.md)<!-- /nav:top -->
+<!-- nav:top -->
+[Contents](../README.md#contents) · Previous: [Timing and pacing](timing.md) · Next: [For office and admin applicants](office-and-admin-applicants.md)
+<!-- /nav:top -->
 
 # Study plans
 
@@ -57,4 +59,6 @@ For when the invitation has arrived and the deadline is close. Check the invitat
 
 ---
 
-<!-- nav:bottom -->← Previous: [Timing and pacing](timing.md) | Next: [For office and admin applicants](office-and-admin-applicants.md) → | [Back to contents](../README.md#contents)<!-- /nav:bottom -->
+<!-- nav:bottom -->
+← Previous: [Timing and pacing](timing.md) | Next: [For office and admin applicants](office-and-admin-applicants.md) → | [Back to contents](../README.md#contents)
+<!-- /nav:bottom -->

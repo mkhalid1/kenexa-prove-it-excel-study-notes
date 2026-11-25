@@ -1,4 +1,6 @@
-<!-- nav:top -->[Contents](../../README.md#contents) · Previous: [Charts and insert tools](charts-and-insert-tools.md) · Next: [How scoring works](../scoring.md)<!-- /nav:top -->
+<!-- nav:top -->
+[Contents](../../README.md#contents) · Previous: [Charts and insert tools](charts-and-insert-tools.md) · Next: [How scoring works](../scoring.md)
+<!-- /nav:top -->
 
 # Page layout and printing
 
@@ -82,4 +84,6 @@ Page layout tasks reward knowing exactly where each button is. Practise them in 
 
 ---
 
-<!-- nav:bottom -->← Previous: [Charts and insert tools](charts-and-insert-tools.md) | Next: [How scoring works](../scoring.md) → | [Back to contents](../../README.md#contents)<!-- /nav:bottom -->
+<!-- nav:bottom -->
+← Previous: [Charts and insert tools](charts-and-insert-tools.md) | Next: [How scoring works](../scoring.md) → | [Back to contents](../../README.md#contents)
+<!-- /nav:bottom -->

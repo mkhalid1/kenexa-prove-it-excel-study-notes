@@ -1,4 +1,6 @@
-<!-- nav:top -->[Contents](../../README.md#contents) · Previous: [Formulas and functions](formulas-and-functions.md) · Next: [Data tools and PivotTables](data-tools-and-pivottables.md)<!-- /nav:top -->
+<!-- nav:top -->
+[Contents](../../README.md#contents) · Previous: [Formulas and functions](formulas-and-functions.md) · Next: [Data tools and PivotTables](data-tools-and-pivottables.md)
+<!-- /nav:top -->
 
 # Lookups and logic
 
@@ -96,4 +98,6 @@ Lookups take longest under time pressure, so time yourself. The [free Kenexa Pro
 
 ---
 
-<!-- nav:bottom -->← Previous: [Formulas and functions](formulas-and-functions.md) | Next: [Data tools and PivotTables](data-tools-and-pivottables.md) → | [Back to contents](../../README.md#contents)<!-- /nav:bottom -->
+<!-- nav:bottom -->
+← Previous: [Formulas and functions](formulas-and-functions.md) | Next: [Data tools and PivotTables](data-tools-and-pivottables.md) → | [Back to contents](../../README.md#contents)
+<!-- /nav:bottom -->

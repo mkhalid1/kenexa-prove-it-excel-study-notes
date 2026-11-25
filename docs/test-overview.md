@@ -1,4 +1,6 @@
-<!-- nav:top -->[Contents](../README.md#contents) · Previous: [Home](../README.md) · Next: [15-minute diagnostic](diagnostic.md)<!-- /nav:top -->
+<!-- nav:top -->
+[Contents](../README.md#contents) · Previous: [Home](../README.md) · Next: [15-minute diagnostic](diagnostic.md)
+<!-- /nav:top -->
 
 # The Kenexa Prove It Excel test explained
 
@@ -62,4 +64,6 @@ The best preparation is doing tasks in a sheet, against a clock. Use Excel itsel
 
 ---
 
-<!-- nav:bottom -->← Previous: [Home](../README.md) | Next: [15-minute diagnostic](diagnostic.md) → | [Back to contents](../README.md#contents)<!-- /nav:bottom -->
+<!-- nav:bottom -->
+← Previous: [Home](../README.md) | Next: [15-minute diagnostic](diagnostic.md) → | [Back to contents](../README.md#contents)
+<!-- /nav:bottom -->

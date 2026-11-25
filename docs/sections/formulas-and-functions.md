@@ -1,4 +1,6 @@
-<!-- nav:top -->[Contents](../../README.md#contents) · Previous: [Workbook and sheet commands](workbook-and-sheet-commands.md) · Next: [Lookups and logic](lookups-and-logic.md)<!-- /nav:top -->
+<!-- nav:top -->
+[Contents](../../README.md#contents) · Previous: [Workbook and sheet commands](workbook-and-sheet-commands.md) · Next: [Lookups and logic](lookups-and-logic.md)
+<!-- /nav:top -->
 
 # Formulas and functions
 
@@ -96,4 +98,6 @@ Typing formulas into a simulated sheet against the clock is a skill of its own. 
 
 ---
 
-<!-- nav:bottom -->← Previous: [Workbook and sheet commands](workbook-and-sheet-commands.md) | Next: [Lookups and logic](lookups-and-logic.md) → | [Back to contents](../../README.md#contents)<!-- /nav:bottom -->
+<!-- nav:bottom -->
+← Previous: [Workbook and sheet commands](workbook-and-sheet-commands.md) | Next: [Lookups and logic](lookups-and-logic.md) → | [Back to contents](../../README.md#contents)
+<!-- /nav:bottom -->

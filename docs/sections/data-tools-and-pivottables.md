@@ -1,4 +1,6 @@
-<!-- nav:top -->[Contents](../../README.md#contents) · Previous: [Lookups and logic](lookups-and-logic.md) · Next: [Charts and insert tools](charts-and-insert-tools.md)<!-- /nav:top -->
+<!-- nav:top -->
+[Contents](../../README.md#contents) · Previous: [Lookups and logic](lookups-and-logic.md) · Next: [Charts and insert tools](charts-and-insert-tools.md)
+<!-- /nav:top -->
 
 # Data tools and PivotTables
 
@@ -96,4 +98,6 @@ PivotTables and dialogs need practice with a real-looking grid. The [free Kenexa
 
 ---
 
-<!-- nav:bottom -->← Previous: [Lookups and logic](lookups-and-logic.md) | Next: [Charts and insert tools](charts-and-insert-tools.md) → | [Back to contents](../../README.md#contents)<!-- /nav:bottom -->
+<!-- nav:bottom -->
+← Previous: [Lookups and logic](lookups-and-logic.md) | Next: [Charts and insert tools](charts-and-insert-tools.md) → | [Back to contents](../../README.md#contents)
+<!-- /nav:bottom -->

@@ -1,4 +1,6 @@
-<!-- nav:top -->[Contents](../../README.md#contents) · Previous: [Formatting and editing](formatting-and-editing.md) · Next: [Formulas and functions](formulas-and-functions.md)<!-- /nav:top -->
+<!-- nav:top -->
+[Contents](../../README.md#contents) · Previous: [Formatting and editing](formatting-and-editing.md) · Next: [Formulas and functions](formulas-and-functions.md)
+<!-- /nav:top -->
 
 # Workbook and sheet commands
 
@@ -85,4 +87,6 @@ Practise these commands under a clock with the [free Kenexa Prove It style Excel
 
 ---
 
-<!-- nav:bottom -->← Previous: [Formatting and editing](formatting-and-editing.md) | Next: [Formulas and functions](formulas-and-functions.md) → | [Back to contents](../../README.md#contents)<!-- /nav:bottom -->
+<!-- nav:bottom -->
+← Previous: [Formatting and editing](formatting-and-editing.md) | Next: [Formulas and functions](formulas-and-functions.md) → | [Back to contents](../../README.md#contents)
+<!-- /nav:bottom -->

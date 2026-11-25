@@ -1,4 +1,6 @@
-<!-- nav:top -->[Contents](../README.md#contents) · Previous: [Page layout and printing](sections/page-layout-and-printing.md) · Next: [Timing and pacing](timing.md)<!-- /nav:top -->
+<!-- nav:top -->
+[Contents](../README.md#contents) · Previous: [Page layout and printing](sections/page-layout-and-printing.md) · Next: [Timing and pacing](timing.md)
+<!-- /nav:top -->
 
 # How scoring works
 
@@ -49,4 +51,6 @@ There is no published pass mark. Using the SMU guidance as a guide only: aim for
 
 ---
 
-<!-- nav:bottom -->← Previous: [Page layout and printing](sections/page-layout-and-printing.md) | Next: [Timing and pacing](timing.md) → | [Back to contents](../README.md#contents)<!-- /nav:bottom -->
+<!-- nav:bottom -->
+← Previous: [Page layout and printing](sections/page-layout-and-printing.md) | Next: [Timing and pacing](timing.md) → | [Back to contents](../README.md#contents)
+<!-- /nav:bottom -->

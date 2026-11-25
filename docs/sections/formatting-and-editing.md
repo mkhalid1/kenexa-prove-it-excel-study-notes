@@ -1,4 +1,6 @@
-<!-- nav:top -->[Contents](../../README.md#contents) · Previous: [15-minute diagnostic](../diagnostic.md) · Next: [Workbook and sheet commands](workbook-and-sheet-commands.md)<!-- /nav:top -->
+<!-- nav:top -->
+[Contents](../../README.md#contents) · Previous: [15-minute diagnostic](../diagnostic.md) · Next: [Workbook and sheet commands](workbook-and-sheet-commands.md)
+<!-- /nav:top -->
 
 # Formatting and editing
 
@@ -96,4 +98,6 @@ Formatting tasks feel different when the sheet is in front of you. Try them insi
 
 ---
 
-<!-- nav:bottom -->← Previous: [15-minute diagnostic](../diagnostic.md) | Next: [Workbook and sheet commands](workbook-and-sheet-commands.md) → | [Back to contents](../../README.md#contents)<!-- /nav:bottom -->
+<!-- nav:bottom -->
+← Previous: [15-minute diagnostic](../diagnostic.md) | Next: [Workbook and sheet commands](workbook-and-sheet-commands.md) → | [Back to contents](../../README.md#contents)
+<!-- /nav:bottom -->

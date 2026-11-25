@@ -1,4 +1,6 @@
-<!-- nav:top -->[Contents](../README.md#contents) · Previous: [For office and admin applicants](office-and-admin-applicants.md) · Next: [FAQ](faq.md)<!-- /nav:top -->
+<!-- nav:top -->
+[Contents](../README.md#contents) · Previous: [For office and admin applicants](office-and-admin-applicants.md) · Next: [FAQ](faq.md)
+<!-- /nav:top -->
 
 # Test-day checklist
 
@@ -42,4 +44,6 @@ If you have time for one more timed run, use the [free Kenexa Prove It style Exc
 
 ---
 
-<!-- nav:bottom -->← Previous: [For office and admin applicants](office-and-admin-applicants.md) | Next: [FAQ](faq.md) → | [Back to contents](../README.md#contents)<!-- /nav:bottom -->
+<!-- nav:bottom -->
+← Previous: [For office and admin applicants](office-and-admin-applicants.md) | Next: [FAQ](faq.md) → | [Back to contents](../README.md#contents)
+<!-- /nav:bottom -->

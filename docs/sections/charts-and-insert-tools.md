@@ -1,4 +1,6 @@
-<!-- nav:top -->[Contents](../../README.md#contents) · Previous: [Data tools and PivotTables](data-tools-and-pivottables.md) · Next: [Page layout and printing](page-layout-and-printing.md)<!-- /nav:top -->
+<!-- nav:top -->
+[Contents](../../README.md#contents) · Previous: [Data tools and PivotTables](data-tools-and-pivottables.md) · Next: [Page layout and printing](page-layout-and-printing.md)
+<!-- /nav:top -->
 
 # Charts and insert tools
 
@@ -83,4 +85,6 @@ Practise chart and insert tasks against the clock with the [free Kenexa Prove It
 
 ---
 
-<!-- nav:bottom -->← Previous: [Data tools and PivotTables](data-tools-and-pivottables.md) | Next: [Page layout and printing](page-layout-and-printing.md) → | [Back to contents](../../README.md#contents)<!-- /nav:bottom -->
+<!-- nav:bottom -->
+← Previous: [Data tools and PivotTables](data-tools-and-pivottables.md) | Next: [Page layout and printing](page-layout-and-printing.md) → | [Back to contents](../../README.md#contents)
+<!-- /nav:bottom -->
