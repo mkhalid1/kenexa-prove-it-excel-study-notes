@@ -60,7 +60,7 @@ Neither SHL nor IBM publishes a rule on this. A simulated window may not respond
 
 ## Is there an Excel hiring test available for practice?
 
-*(asked on Google)* SHL's IBM Kenexa catalog lists Excel tutorials, such as the [Excel 2016 Tutorial](https://www.shl.com/c/global/ibm-kenexa-catalog/view/34288-microsoft-excel-2016-tutorial/), but these are products employers buy. For free practice, this repo has 92 original items, and PrepClubs has a [free Kenexa Prove It style Excel practice test](https://prepclubs.com/free-practice-tests/kenexa-prove-it?utm_source=github&utm_medium=referral&utm_campaign=study-notes&utm_content=kenexa-prove-it-excel).
+*(asked on Google)* SHL's IBM Kenexa catalog lists Excel tutorials, such as the [Excel 2016 Tutorial](https://www.shl.com/c/global/ibm-kenexa-catalog/view/34288-microsoft-excel-2016-tutorial/), but these are products employers buy. For free practice, this repo has 92 original items, and PrepClubs has a [free Kenexa Prove It style Excel practice test](https://prepclubs.com/free-practice-tests/kenexa-prove-it?utm_source=github&utm_medium=referral&utm_campaign=ay9ay7&utm_content=kenexa-prove-it-excel).
 
 ## Is this the same as a Microsoft Excel certification exam?
 
@@ -70,7 +70,7 @@ No. Microsoft's certification exams are separate qualifications run by Microsoft
 
 - The 28 practice items in this repo, starting with the [diagnostic](diagnostic.md)
 - Your own copy of Excel, rebuilding the sheets in the section guides
-- The [free timed Kenexa Prove It style Excel practice test on PrepClubs](https://prepclubs.com/free-practice-tests/kenexa-prove-it?utm_source=github&utm_medium=referral&utm_campaign=study-notes&utm_content=kenexa-prove-it-excel)
+- The [free timed Kenexa Prove It style Excel practice test on PrepClubs](https://prepclubs.com/free-practice-tests/kenexa-prove-it?utm_source=github&utm_medium=referral&utm_campaign=ay9ay7&utm_content=kenexa-prove-it-excel)
 
 ---
 

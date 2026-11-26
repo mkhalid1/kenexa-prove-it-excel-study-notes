@@ -40,7 +40,7 @@
 
 ## Last practice before the real one
 
-If you have time for one more timed run, use the [free Kenexa Prove It style Excel practice test on PrepClubs](https://prepclubs.com/free-practice-tests/kenexa-prove-it?utm_source=github&utm_medium=referral&utm_campaign=study-notes&utm_content=kenexa-prove-it-excel) a day or two before, not on the morning of the test.
+If you have time for one more timed run, use the [free Kenexa Prove It style Excel practice test on PrepClubs](https://prepclubs.com/free-practice-tests/kenexa-prove-it?utm_source=github&utm_medium=referral&utm_campaign=ay9ay7&utm_content=kenexa-prove-it-excel) a day or two before, not on the morning of the test.
 
 ---
 

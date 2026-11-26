@@ -60,7 +60,7 @@ Kenexa was a recruiting and assessment company. IBM completed its acquisition on
 
 ## Practise the real format
 
-The best preparation is doing tasks in a sheet, against a clock. Use Excel itself for the hands-on part. For a timed run in the same style, with spreadsheet grids, the formula bar and a score by category, try the [free Kenexa Prove It style Excel practice test on PrepClubs](https://prepclubs.com/free-practice-tests/kenexa-prove-it?utm_source=github&utm_medium=referral&utm_campaign=study-notes&utm_content=kenexa-prove-it-excel). It uses multiple choice to keep the same decisions, so pair it with hands-on practice in Excel.
+The best preparation is doing tasks in a sheet, against a clock. Use Excel itself for the hands-on part. For a timed run in the same style, with spreadsheet grids, the formula bar and a score by category, try the [free Kenexa Prove It style Excel practice test on PrepClubs](https://prepclubs.com/free-practice-tests/kenexa-prove-it?utm_source=github&utm_medium=referral&utm_campaign=ay9ay7&utm_content=kenexa-prove-it-excel). It uses multiple choice to keep the same decisions, so pair it with hands-on practice in Excel.
 
 ---
 

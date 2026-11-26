@@ -80,7 +80,7 @@ These 2 items are original, written for these notes. They are not taken from any
 
 </details>
 
-Want more? The [free timed Kenexa Prove It style Excel practice test on PrepClubs](https://prepclubs.com/free-practice-tests/kenexa-prove-it?utm_source=github&utm_medium=referral&utm_campaign=study-notes&utm_content=kenexa-prove-it-excel) has a full 30-question run with real spreadsheet grids, every answer explained.
+Want more? The [free timed Kenexa Prove It style Excel practice test on PrepClubs](https://prepclubs.com/free-practice-tests/kenexa-prove-it?utm_source=github&utm_medium=referral&utm_campaign=ay9ay7&utm_content=kenexa-prove-it-excel) has a full 30-question run with real spreadsheet grids, every answer explained.
 
 ## Score yourself
 
@@ -94,7 +94,7 @@ Want more? The [free timed Kenexa Prove It style Excel practice test on PrepClub
 
 ## Next step
 
-Typing formulas into a simulated sheet against the clock is a skill of its own. Practise it with the [free Kenexa Prove It style Excel practice test on PrepClubs](https://prepclubs.com/free-practice-tests/kenexa-prove-it?utm_source=github&utm_medium=referral&utm_campaign=study-notes&utm_content=kenexa-prove-it-excel), then come back to the traps list for anything you missed.
+Typing formulas into a simulated sheet against the clock is a skill of its own. Practise it with the [free Kenexa Prove It style Excel practice test on PrepClubs](https://prepclubs.com/free-practice-tests/kenexa-prove-it?utm_source=github&utm_medium=referral&utm_campaign=ay9ay7&utm_content=kenexa-prove-it-excel), then come back to the traps list for anything you missed.
 
 ---
 

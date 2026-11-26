@@ -35,7 +35,7 @@ This is our own guidance, not SHL's. Use it to judge whether you are on pace.
 
 ## Practise against the clock
 
-Do each section's 2 items untimed first, so you learn the rules. Then do full timed runs. The [free Kenexa Prove It style Excel practice test on PrepClubs](https://prepclubs.com/free-practice-tests/kenexa-prove-it?utm_source=github&utm_medium=referral&utm_campaign=study-notes&utm_content=kenexa-prove-it-excel) runs on a clock and breaks your score down by category, which shows where your time went.
+Do each section's 2 items untimed first, so you learn the rules. Then do full timed runs. The [free Kenexa Prove It style Excel practice test on PrepClubs](https://prepclubs.com/free-practice-tests/kenexa-prove-it?utm_source=github&utm_medium=referral&utm_campaign=ay9ay7&utm_content=kenexa-prove-it-excel) runs on a clock and breaks your score down by category, which shows where your time went.
 
 ---
 

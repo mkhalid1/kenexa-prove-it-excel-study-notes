@@ -2,7 +2,7 @@
 
 A free, complete study guide for the Kenexa Prove It Excel test, the Excel skills test from IBM Kenexa that SHL now delivers: what the Normal User, Power User and Whole Test versions cover, a clear method for each of seven skill areas, 28 original practice items with full explanations, how the score report really works, and study plans for a week or a weekend. Written for anyone sent the test, with a dedicated page for office and admin applicants. Facts about the test come only from SHL, IBM and an employer's own guide, each one [cited](docs/sources.md). Every formula answer was checked in a spreadsheet engine.
 
-Want to see where you stand first? Take the [free timed Kenexa Prove It style Excel practice test on PrepClubs](https://prepclubs.com/free-practice-tests/kenexa-prove-it?utm_source=github&utm_medium=referral&utm_campaign=study-notes&utm_content=kenexa-prove-it-excel), or the shorter [15-minute diagnostic](docs/diagnostic.md) in this repo.
+Want to see where you stand first? Take the [free timed Kenexa Prove It style Excel practice test on PrepClubs](https://prepclubs.com/free-practice-tests/kenexa-prove-it?utm_source=github&utm_medium=referral&utm_campaign=ay9ay7&utm_content=kenexa-prove-it-excel), or the shorter [15-minute diagnostic](docs/diagnostic.md) in this repo.
 
 ## Start here
 
@@ -193,7 +193,7 @@ Every guide has the same parts: what it measures, how the tasks look, a step-by-
 - **Test yourself honestly.** Answers are hidden under "Answers and explanations". Commit to an answer before you open them.
 - **Read every explanation,** including for items you got right. Most say why the nearest wrong answer is wrong, which is where the learning is.
 - **Keep a miss log.** For each miss, write what you did, what the task needed and where it lives. The [study plans](docs/study-plans.md#how-to-review-a-missed-item) show how.
-- **Practise timed.** The notes teach the commands. A timed run, such as the [free one on PrepClubs](https://prepclubs.com/free-practice-tests/kenexa-prove-it?utm_source=github&utm_medium=referral&utm_campaign=study-notes&utm_content=kenexa-prove-it-excel), teaches the pace.
+- **Practise timed.** The notes teach the commands. A timed run, such as the [free one on PrepClubs](https://prepclubs.com/free-practice-tests/kenexa-prove-it?utm_source=github&utm_medium=referral&utm_campaign=ay9ay7&utm_content=kenexa-prove-it-excel), teaches the pace.
 - **Clone or fork it** if you want to annotate your own copy. The structure also works as a GitBook space: see [SUMMARY.md](SUMMARY.md).
 
 ## About the practice items

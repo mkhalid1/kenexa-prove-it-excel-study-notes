@@ -41,7 +41,7 @@ Admin jobs use a small, predictable part of Excel every day. These are the tasks
 
 ## Practise before you apply
 
-If you know a role will involve an Excel test, practise before the invitation arrives, when you have time. Use the [7-day plan](study-plans.md#7-day-plan), and take a timed run with the [free Kenexa Prove It style Excel practice test on PrepClubs](https://prepclubs.com/free-practice-tests/kenexa-prove-it?utm_source=github&utm_medium=referral&utm_campaign=study-notes&utm_content=kenexa-prove-it-excel).
+If you know a role will involve an Excel test, practise before the invitation arrives, when you have time. Use the [7-day plan](study-plans.md#7-day-plan), and take a timed run with the [free Kenexa Prove It style Excel practice test on PrepClubs](https://prepclubs.com/free-practice-tests/kenexa-prove-it?utm_source=github&utm_medium=referral&utm_campaign=ay9ay7&utm_content=kenexa-prove-it-excel).
 
 ---
 

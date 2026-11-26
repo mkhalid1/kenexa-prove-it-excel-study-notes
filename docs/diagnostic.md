@@ -216,7 +216,7 @@ Count your score for each part out of 2.
 
 Start with the part where you scored lowest. If two parts tie, start with Formatting and editing or Formulas and functions, because the Normal User test is built around them.
 
-Then pick a [study plan](study-plans.md). If you want a full timed run with real spreadsheet grids, try the [free Kenexa Prove It style Excel practice test on PrepClubs](https://prepclubs.com/free-practice-tests/kenexa-prove-it?utm_source=github&utm_medium=referral&utm_campaign=study-notes&utm_content=kenexa-prove-it-excel).
+Then pick a [study plan](study-plans.md). If you want a full timed run with real spreadsheet grids, try the [free Kenexa Prove It style Excel practice test on PrepClubs](https://prepclubs.com/free-practice-tests/kenexa-prove-it?utm_source=github&utm_medium=referral&utm_campaign=ay9ay7&utm_content=kenexa-prove-it-excel).
 
 ---
 
